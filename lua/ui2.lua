@@ -5,9 +5,6 @@ ui2.enable({
     targets = {
       progress = 'msg'
     },
-    msg = {
-      timeout = 2000
-    }
   }
 })
 

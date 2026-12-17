@@ -1,3 +1,4 @@
+---@diagnostic disable: assign-type-mismatch
 local set = vim.opt
 
 set.langremap = false
@@ -90,6 +91,9 @@ set.listchars = {
 
 -- cursor appearance
 set.guicursor = 'n-v-c-sm:block,i-ci-ve:ver25,r-cr-o:hor20,t:ver25-TermCursor'
+
+-- message options
+set.messagesopt = 'hit-enter,history:500,progress:c,timeout:2000'
 
 -- handle clipboard under wsl
 if IsWSL() then
