@@ -141,6 +141,11 @@ Kmap('n', '<leader>`', function() vim.cmd.cd('%:h') end,
   'Set working directory to that of the current file',
   { silent = false })
 
+Kmap('n', '<leader>A', function()
+    Align_cursors()
+  end,
+  'Align multicursors')
+
 Kmap('n', '<Esc>', function()
     vim.api.nvim_buf_clear_namespace(0, vim.api.nvim_create_namespace('nvim.multicursor'), 0, -1)
     vim.cmd.noh()
