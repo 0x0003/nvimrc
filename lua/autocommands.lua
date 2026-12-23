@@ -2,7 +2,7 @@
 Auc('TextYankPost', {
   group = Aug('YankHighlight', { clear = true }),
   callback = function()
-    vim.highlight.on_yank()
+    vim.hl.hl_op()
   end,
 })
 
